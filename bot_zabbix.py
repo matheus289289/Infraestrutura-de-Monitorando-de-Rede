@@ -2,13 +2,15 @@
 import requests
 import time
 
+# ATENCAO: NAO EXPONHA TOKEND NO CODIGO. CRIE UM ARQUIVO COM AS CREDENCIAIS E DE PERMISSAO 600 NO ARQUIVO.
+
 # ===== CONFIG ===== OBS: não deixe o token solto no código. crie um arquivo para as credenciais e de permissão 600 no arquivo.
 
-TELEGRAM_TOKEN = "SEU_TOKEN" 
-CHAT_ID = "SEU_ID"
+TELEGRAM_TOKEN = "SEU_TOKEN" #APONTE PARA ARQUIVO COM CREDENCIAIS
+CHAT_ID = "SEU_ID"# APONTE PARA O ARQUIVO COM CREDENCIAIS
 
-ZABBIX_URL = "http://IP_ZABBIX/zabbix/api_jsonrpc.php"
-ZABBIX_TOKEN = "SEU_TOKEN_ZABBIX"            
+ZABBIX_URL = "http://IP_ZABBIX/zabbix/api_jsonrpc.php"# IDEM
+ZABBIX_TOKEN = "SEU_TOKEN_ZABBIX" # IDEM           
 
 HOST_NAME = "HOSTNAME_DO_MONITORAMENTO"
 
