@@ -1,19 +1,22 @@
 # -*- coding: utf-8 -*-
 import requests
 import time
+import os
+from dotenv import load_dotenv
 
 # ATENCAO: NAO EXPONHA TOKEND NO CODIGO. CRIE UM ARQUIVO COM AS CREDENCIAIS E DE PERMISSAO 600 NO ARQUIVO.
 
 # ===== CONFIG ===== OBS: não deixe o token solto no código. crie um arquivo para as credenciais e de permissão 600 no arquivo.
 
-TELEGRAM_TOKEN = "SEU_TOKEN" #APONTE PARA ARQUIVO COM CREDENCIAIS
-CHAT_ID = "SEU_ID"# APONTE PARA O ARQUIVO COM CREDENCIAIS
+load_dotenv()
 
-ZABBIX_URL = "http://IP_ZABBIX/zabbix/api_jsonrpc.php"# IDEM
-ZABBIX_TOKEN = "SEU_TOKEN_ZABBIX" # IDEM           
+TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN")
+CHAT_ID = os.getenv("CHAT_ID")
+ZABBIX_URL = os.getenv("ZABBIX_URL")
+ZABBIX_TOKEN = os.getenv("ZABBIX_TOKEN")
+HOST_NAME = os.getenv("HOST_NAME")
 
-HOST_NAME = "HOSTNAME_DO_MONITORAMENTO"
-
+#Não esqueça de antes de por em produção dar chmod 600 no arquivo .env.
 # Interfaces
 ITEM_DOWNLOAD = "net.if.in[ifInOctets.X]"
 ITEM_UPLOAD = "net.if.out[ifOutOctets.X]"
